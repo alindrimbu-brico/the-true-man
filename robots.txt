@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://the-true-man.vercel.app/sitemap.xml
