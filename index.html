@@ -576,13 +576,16 @@
       border-top: 1px solid var(--border);
       background: #050507;
       padding: 56px 0;
+      text-align: center;
     }
     .footer-top {
       display: flex;
+      flex-direction: column;
       flex-wrap: wrap;
-      justify-content: space-between;
+      justify-content: center;
       align-items: center;
-      gap: 24px;
+      text-align: center;
+      gap: 22px;
       padding-bottom: 28px;
       border-bottom: 1px solid var(--border);
     }
@@ -591,9 +594,10 @@
       font-size: 18px;
       letter-spacing: 0.18em;
       color: var(--gold-light);
+      text-align: center;
     }
-    .footer-sub { font-size: 14px; color: var(--ink-muted); margin: 6px 0 0; }
-    .sibling-row { display: flex; flex-wrap: wrap; gap: 10px; }
+    .footer-sub { font-size: 14px; color: var(--ink-muted); margin: 6px auto 0; text-align: center; }
+    .sibling-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
     .chip {
       padding: 9px 15px;
       border: 1px solid rgba(255,255,255,0.16);
@@ -602,15 +606,19 @@
       letter-spacing: 0.15em;
       text-transform: uppercase;
       color: #D8D2C8;
+      text-align: center;
       transition: border-color 0.2s, color 0.2s;
     }
     .chip:hover { border-color: var(--gold); color: var(--gold-light); }
     .footer-bottom {
       padding-top: 22px;
       display: flex;
+      flex-direction: column;
       flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 12px;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      gap: 10px;
       font-family: var(--mono);
       font-size: 11.5px;
       letter-spacing: 0.16em;
